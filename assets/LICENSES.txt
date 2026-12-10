@@ -1,0 +1,7 @@
+3D models by Quaternius (https://quaternius.com) — CC0 1.0 Public Domain.
+Downloaded from poly.pizza mirrors of Quaternius packs:
+ - Characters: Ultimate Modular Men pack (Punk, Punk2, BusinessMan, Hoodie, Casual, Adventurer, Adventurer2, Swat),
+   Animated Men/Women (ManInSuit, WomanCasual)
+ - Cars: Realistic Car Pack (Police, SUV, SportsCar, Taxi)
+ - Animals: Cat, Horse
+License: https://creativecommons.org/publicdomain/zero/1.0/

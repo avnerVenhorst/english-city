@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1020" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="manifest" href="/english-city/manifest.webmanifest" />
+  <title>English City</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;800&display=swap" rel="stylesheet" />
+  <script type="module" crossorigin src="/english-city/assets/index-CWcboreX.js"></script>
+  <link rel="stylesheet" crossorigin href="/english-city/assets/index-Birv6XNS.css">
+</head>
+<body>
+  <div id="app"></div>
+
+  <!-- HUD -->
+  <div id="hud" class="hidden">
+    <canvas id="minimap" width="240" height="240"></canvas>
+    <div id="wallet">
+      <div class="coin gems"><span>💎</span><b id="gems">0</b></div>
+      <div class="coin cash"><span>$</span><b id="cash">0</b></div>
+    </div>
+    <button id="btn-phone" class="round-btn" aria-label="טלפון">📱</button>
+    <button id="btn-view" class="round-btn" aria-label="גוף ראשון / מצלמה מאחור" title="V">👁</button>
+    <div id="objective" class="hidden"><div class="obj-en" dir="ltr"></div><div class="obj-he"></div></div>
+    <div id="timer" class="hidden" dir="ltr"></div>
+    <div id="speedo" class="hidden" dir="ltr"><b>0</b><small>km/h</small></div>
+    <div id="prompt" class="hidden"></div>
+    <div id="toasts"></div>
+    <div id="crosshair" class="hidden"></div>
+    <div id="hp" class="hidden"><span>❤️</span><div class="hpbar"><i></i></div></div>
+  </div>
+
+  <!-- Touch controls (shown on touch devices) -->
+  <div id="touch" class="hidden">
+    <div id="look-zone"></div>
+    <div id="joy"><div id="joy-knob"></div></div>
+    <div id="touch-buttons">
+      <button data-act="jump" class="tbtn big">⤒</button>
+      <button data-act="sprint" class="tbtn">🏃</button>
+      <button data-act="interact" class="tbtn act hidden" id="tbtn-interact">E</button>
+      <button data-act="vehicle" class="tbtn act hidden" id="tbtn-vehicle">🚗</button>
+      <button data-act="fire" class="tbtn hidden" id="tbtn-fire">⚡</button>
+      <button data-act="eat" class="tbtn hidden" id="tbtn-eat">🍕</button>
+      <button data-act="brake" class="tbtn hidden" id="tbtn-brake">🛑</button>
+      <button data-act="accel" class="tbtn big hidden" id="tbtn-accel">▲</button>
+      <button data-act="reverse" class="tbtn hidden" id="tbtn-reverse">▼</button>
+    </div>
+  </div>
+
+  <!-- Modal layer for dialogs, sentence builder, shops, phone -->
+  <div id="modal" class="hidden"></div>
+
+  <!-- Start / loading screen -->
+  <div id="start">
+    <div class="start-card">
+      <h1 dir="ltr">ENGLISH <span>CITY</span></h1>
+      <p class="tag">משחק עולם פתוח — כל משימה היא אנגלית</p>
+      <div id="load-bar"><div id="load-fill"></div></div>
+      <p id="load-text">טוען…</p>
+      <button id="btn-start" class="primary hidden">יאללה, מתחילים ▶</button>
+      <p class="keys desktop-only">WASD תנועה · עכבר מבט · Shift ריצה · Space קפיצה/בלם · E פעולה · F רכב · Tab טלפון</p>
+    </div>
+  </div>
+
+  <div id="rotate-hint">📱↻ סובבו את הטלפון לרוחב</div>
+
+</body>
+</html>
